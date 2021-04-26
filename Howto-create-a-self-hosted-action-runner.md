@@ -2,7 +2,7 @@
 * `sudo SUSEConnect --product sle-module-desktop-applications/15.2/x86_64`
 * `sudo SUSEConnect --product sle-module-development-tools/15.2/x86_64`
 * `sudo SUSEConnect -p sle-module-containers/15.2/x86_64`
-* ```sudo zypper install docker git make wget```
+* ```sudo zypper install docker git jq make wget```
 * `sudo systemctl enable docker`
 * `sudo systemctl start docker`
 * Install and run [github action runner](https://github.com/epinio/epinio/settings/actions)
