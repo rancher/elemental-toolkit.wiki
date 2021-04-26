@@ -1,6 +1,7 @@
 * Install SLES-15-SP2 or openSUSE Leap 15.2
 * `sudo SUSEConnect --product sle-module-desktop-applications/15.2/x86_64`
 * `sudo SUSEConnect --product sle-module-development-tools/15.2/x86_64`
+* `sudo SUSEConnect -p sle-module-containers/15.2/x86_64`
 * ```sudo zypper install docker git make wget```
 * `sudo systemctl enable docker`
 * `sudo systemctl start docker`
