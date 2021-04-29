@@ -1,4 +1,4 @@
-`cos-toolkit` is a toolset that enables you to build and distribute Linux derivatives as containers. 
+[`cos-toolkit`](https://github.com/rancher-sandbox/cOS-toolkit) is a toolset that enables you to build and distribute Linux derivatives as containers. 
 
 Currently, the toolkit supports creating derivatives from OpenSUSE, Fedora and Ubuntu, although it's rather simple to add support for other OS families and architecures. <!-- TODO: Docs missing here -->
 
