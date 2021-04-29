@@ -1,12 +1,12 @@
-`cos-toolkit` is a toolset that enables to build and distribute Linux derivatives as containers. 
+`cos-toolkit` is a toolset that enables you to build and distribute Linux derivatives as containers. 
 
 Currently, the toolkit supports creating derivatives from OpenSUSE, Fedora and Ubuntu, although it's rather simple to add support for other OS families and architecures. <!-- TODO: Docs missing here -->
 
 ## First steps
 
-The starting point to use cos-toolkit is to see it in action with our [sample repository](https://github.com/rancher-sandbox/cos-toolkit-sample-repo). 
+The starting point to use cos-toolkit is to see it in action with our [sample repository](https://github.com/rancher-sandbox/cos-toolkit-sample-repo).
 
-The repository contain the definitions of a [SampleOS](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/tree/master/packages/sampleOS) boilerplate, which results in an immutable-single image distro and a [simple HTTP service on top](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/tree/master/packages/sampleOSService) that starts it on boot.
+The repository contains the definitions of a [SampleOS](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/tree/master/packages/sampleOS) boilerplate, which results in an immutable single-image distro and a [simple HTTP service on top](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/tree/master/packages/sampleOSService) that gets started on boot.
 
 To give it a quick shot, it's as simple as cloning the [Github repository](https://github.com/rancher-sandbox/cos-toolkit-sample-repo), and running cos-build:
 
@@ -17,7 +17,7 @@ $ source .envrc
 $ cos-build
 ```
 
-This command will build a docker image which contains the required dependencies to build the custom OS, and will later use to build the OS itself. The result will be a set of docker images and an ISO which you can boot with your environment of choice. 
+This command will build a container image which contains the required dependencies to build the custom OS, and will later be used to build the OS itself. The result will be a set of container images and an ISO which you can boot with your environment of choice. 
 
 ## Repository layout
 
