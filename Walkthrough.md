@@ -21,13 +21,13 @@ This command will build a container image which contains the required dependenci
 
 ## Repository layout
 
-`cos-toolkit` uses [luet](https://github.com/mudler/luet) behind the scenes to build the images which offers a YAML syntax and a template engine to define packages that are built from containers.
+`cos-toolkit` uses [luet](https://github.com/mudler/luet) behind the scenes to build the images. Luet uses a YAML syntax and a template engine to define packages that are built from containers.
 
-The sample repository and `cos-toolkit` are [Luet trees](https://luet-lab.github.io/docs/docs/concepts/packages/specfile/) which contains package definitions, this allows derivatives to re-use the same components of `cos` as a whole, just consume parts of it or **point to specific versions of it** by checking out the `cos-toolkit` version in the derivative's tree repository.
+The sample repository and `cos-toolkit` are [Luet trees](https://luet-lab.github.io/docs/docs/concepts/packages/specfile/) which contains package definitions. This allows derivatives to re-use the same components of `cos` as a whole, just consume parts of it or **point to specific versions of it** by checking out the `cos-toolkit` version in the derivative's tree repository.
 
 The [.luet.yaml](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/blob/master/.luet.yaml) file in the repository root defines where to take the compilations definition from and links it with the images built by the `cos-toolkit` CI. 
 
-_Note: You can, anytime decide to drop this file and replace with a git submodule inside the `packages` directory - this allows you to point to specific versions of `cos-toolkit`._
+_Note: You can at any time decide to drop this file and replace it with a git submodule inside the `packages` directory - this allows you to point to specific versions of `cos-toolkit`._
 
 In the repository we define just two packages: 
 
@@ -46,7 +46,7 @@ requires:
   version: ">=0"
 ```
 
-This already allows us to inherit all the `system/cos` featureset, which is presented in the [README](https://github.com/rancher-sandbox/cOS-toolkit#readme), we just apply some minor changes ( default username and password ) and [define where our images will be pushed to](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/blob/master/packages/sampleOS/02_upgrades.yaml). This is needed in order to allow `cos-upgrade` to upgrade from your container registry.
+This already allows us to inherit all the `system/cos` featureset, which is presented in the [README](https://github.com/rancher-sandbox/cOS-toolkit#readme). We just apply some minor changes ( default username and password ) and [define where our images will be pushed to](https://github.com/rancher-sandbox/cos-toolkit-sample-repo/blob/master/packages/sampleOS/02_upgrades.yaml). This is needed in order to allow `cos-upgrade` to upgrade from your container registry.
 
 
 At this point, we have our application, which is a golang app, and the build definition looks like the following:
