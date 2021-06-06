@@ -1,0 +1,3 @@
+Some reference information about how to setup images for AWS, GCP and AZURE is noted in cloud images spike issue [#174](https://github.com/rancher-sandbox/cOS-toolkit/issues/174#issuecomment-843322156). In that comment some reference setup is exposed (bootloader config, disk layout, custom package for each cloud provider, etc.)
+
+Also some smoke tests in AWS have been executed based on the setup suggested in this [comment](https://github.com/rancher-sandbox/cOS-toolkit/issues/174#issuecomment-843324824) and coded in [PR #235](https://github.com/rancher-sandbox/cOS-toolkit/pull/235)
