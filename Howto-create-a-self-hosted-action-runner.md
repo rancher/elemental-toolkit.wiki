@@ -8,4 +8,4 @@
 * Install `kubectl` to ~/bin (there's no recent kubectl for SLE, download a binary :-/ )
 * `sudo systemctl enable docker`
 * `sudo systemctl start docker`
-* Install and run [github action runner](https://github.com/epinio/epinio/settings/actions)
+* Install and run [github action runner](https://github.com/rancher-sandbox/cOS-toolkit/settings/actions/runners)
