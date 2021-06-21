@@ -1,4 +1,4 @@
-This is a deployment that can be used to deploy github runners in a k8s cluster, mind to replace `TOKEN` and `OWNER` accordingly
+This is a deployment that can be used to deploy github runners in a k8s cluster, mind to replace `TOKEN` and `OWNER` accordingly, and the resources allocated to the docker daemon as well.
 
 ```yaml
 ---
