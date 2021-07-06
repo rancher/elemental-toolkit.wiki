@@ -11,12 +11,12 @@ The configuration file of this example has two purposes: first it deploys cOS, s
 K3S + Fleet + System Upgrades Controller.
 
 On first boot it will fail to boot cOS grub menu entry and fallback
-to cOS-Recovery system. From there it will partition the vanilla image to create the main system partition (COS_STATE)
-and add an extra partition for persistent data (COS_PERSISTENT). It will use the full disk, a disk of at least 20GiB
+to cOS-Recovery system. From there it will partition the vanilla image to create the main system partition (`COS_STATE`)
+and add an extra partition for persistent data (`COS_PERSISTENT`). It will use the full disk, a disk of at least 20GiB
 is recommended. After partitioning it will deploy the main system on `COS_STATE` and reboot to it.
 
-On consequent boots it will simply boot from COS_STATE, there it prepares the persistent areas of the system (arranges few bind
-mounts inside COS_PERSISTENT) and then it runs an standard installation of K3s, Fleet and System Upgrade Controller. After few minutes after the system is up the K3s cluster is up and running.
+On consequent boots it will simply boot from `COS_STATE`, there it prepares the persistent areas of the system (arranges few bind
+mounts inside `COS_PERSISTENT`) and then it runs an standard installation of K3s, Fleet and System Upgrade Controller. After few minutes after the system is up the K3s cluster is up and running.
 
 ### User data configuration file
 ```yaml
