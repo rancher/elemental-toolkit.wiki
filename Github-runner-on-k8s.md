@@ -218,3 +218,5 @@ spec:
         - name: dind-certs
           mountPath: /certs
 ```
+
+For autoscaling, see also: https://github.com/actions-runner-controller/actions-runner-controller
