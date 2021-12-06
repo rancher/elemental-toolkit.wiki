@@ -21,6 +21,6 @@ bs=16M status=progress
 ```
 $> git clone https://git@github.com/rancher-sandbox/cOS-toolkit
 $> cd cOS-toolkit
-$> sudo ./images/arm-img-builder.sh --model rpi64 --local
+$> sudo ./images/arm-img-builder.sh --model rpi64
 $> sudo dd if=arm.img of=/dev/sdX bs=16M status=progress
 ```
