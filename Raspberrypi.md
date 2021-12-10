@@ -11,8 +11,9 @@ Navigate to https://quay.io/repository/costoolkit/examples?tag=latest&tab=tags
 and get the latest tag for the raspberry pi image, e.g. `quay.io/costoolkit/examples:rpi-0.7.9-9-g55eff5c9.img`.
 
 ```
-$> sudo luet util unpack quay.io/costoolkit/examples:<tag acquired from quay>.img pi.img
-$> sudo dd if=pi.img/build/cOS-example-<tag acquired from quay>.img of=/dev/sdX
+$> tag=rpi-0.7.9-9-g55eff5c9.img
+$> sudo luet util unpack quay.io/costoolkit/examples:$tag.img pi.img
+$> sudo dd if=pi.img/build/cOS-example-$tag.img of=/dev/sdX
 bs=16M status=progress
 ```
 
