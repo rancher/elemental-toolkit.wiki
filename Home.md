@@ -1,7 +1,4 @@
-Welcome to the cOS-toolkit wiki!
-
-## Deployment Examples
-- [K3S + Fleet on top of cOS Vanilla image](K3s-and-Fleet-on-top-of-cOS-Vanilla-image)
+Welcome to the Elemental-toolkit wiki!
 
 ## Development
 
