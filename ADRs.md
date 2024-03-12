@@ -46,8 +46,8 @@ While doing this we should also refactor the mentioned commands to deploy the
 recovery image in the same way.
 
 ### Consequences
-This should unify our code-base to use the same deployment of recovery system
-in all code paths.
+We will use the same code to deploy the recovery system for build, install and
+upgrade commands.
 
 We remove the need for loopback devices when booting the recovery system. This
 means we take another step toward being bootloader agnostic.
