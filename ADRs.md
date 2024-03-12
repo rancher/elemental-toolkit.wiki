@@ -31,7 +31,7 @@ The following code paths deploy recovery systems:
   * build-disk: Uses the recovery image to deploy bootloader and the recovery
     system. Uses CreateImageFromTree directly.
   * build-iso: Brings it's own grub configuration, but uses the provided
-    bootloader and extracts kernel+initrd to a boot/<arch>/loader/ directory.
+    bootloader and extracts kernel+initrd to a boot/\<arch\>/loader/ directory.
     Uses a custom variety of DumpSource and directly calling
     utils.CreateSquashFS
   * install: Deploys the system image and uses it as a snapshot source to
