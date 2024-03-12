@@ -20,11 +20,10 @@ What becomes easier or more difficult to do because of this change?
 Proposed
 
 ### Context
-To boot the recovery system today the bootloader needs to mount the recovery
-image on a loopback device.
-
-Also secure-boot is currently not supported for squashfs recovery systems since
+Secure-boot is currently not supported for squashfs recovery systems since
 our grub2 artifacts do not include the signed squashfs module.
+
+We default to using squashfs when building raw disk images.
 
 The following code paths deploy recovery systems:
 
@@ -39,18 +38,17 @@ The following code paths deploy recovery systems:
   * upgrade-recovery: Uses DeployImage directly.
 
 ### Decision
-We should consider extracting the kernel and initrd from the image 
-to be able to directly boot the recovery system without loopback devices.
+We will extract the kernel and initrd from the image to be able to directly
+boot the recovery system without loopback devices.
 
-While doing this we should also refactor the mentioned commands to deploy the
+While doing this we will also refactor the mentioned commands to deploy the
 recovery image in the same way.
 
 ### Consequences
-We will use the same code to deploy the recovery system for build, install and
+The same code is used to deploy the recovery system for build, install and
 upgrade commands.
 
-We remove the need for loopback devices when booting the recovery system. This
-means we take another step toward being bootloader agnostic.
+The need for loopback devices when booting the recovery system is removed.
 
 We will also be able to secure-boot our expandable disk images and use
 compression without affecting secure-boot status.
