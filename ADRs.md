@@ -17,7 +17,7 @@ What becomes easier or more difficult to do because of this change?
 ## 0001-extract-recovery-kernel
 
 ### Status
-Proposed
+Merged
 
 ### Context
 Secure-boot is currently not supported for squashfs recovery systems since
